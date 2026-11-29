@@ -67,6 +67,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },
+    {
+      url: `${SITE_URL}/business`,
+      lastModified: latestDate,
+      changeFrequency: "yearly" as const,
+      priority: 0.7,
+    },
     ...categoryRoutes,
     ...entryRoutes,
   ];

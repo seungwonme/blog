@@ -1,5 +1,6 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
+import Link from "next/link";
 import { createPersonJsonLd, createWebSiteJsonLd, JsonLd } from "@/shared/lib";
 import "./globals.css";
 
@@ -98,7 +99,10 @@ export default function RootLayout({
         <JsonLd data={createWebSiteJsonLd()} />
         {children}
         <footer className="px-4 py-2 text-center text-xs opacity-60">
-          상호: 에이든 / 대표자: 안승원 / Business name: 에이든 (Aiden)
+          상호: 에이든 / 대표자: 안승원 / Business name: 에이든 (Aiden) /{" "}
+          <Link href="/business" className="underline underline-offset-2">
+            Business
+          </Link>
         </footer>
         <Analytics />
       </body>

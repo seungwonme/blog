@@ -7,6 +7,7 @@ export type CommandName =
   | "grep"
   | "ask"
   | "about"
+  | "business"
   | "tags"
   | "whoami"
   | "hostname"
