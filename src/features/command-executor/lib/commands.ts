@@ -15,6 +15,7 @@ const HELP_TEXT = `Available commands:
   ask "<question>"  Ask AI about blog content
   !                 Toggle AI chat mode (remembers context)
   about             Show profile information
+  business          Show business information (opens /business)
   email             Send me an email
   tags              List all tags
   whoami            Who are you?
@@ -32,6 +33,12 @@ Keyboard shortcuts:
   Ctrl+W            Delete word before cursor
   Ctrl+C            Cancel input
   Ctrl+L / Cmd+K    Clear screen`;
+
+const BUSINESS_TEXT = `# Business information
+
+Aiden (에이든) - a sole proprietorship of Seungwon Ahn (안승원), Republic of Korea. It develops and maintains Fishcut, an open-source video editor.
+
+Full page: [https://www.aidenahn.com/business](https://www.aidenahn.com/business)`;
 
 // ls 출력은 markdown으로 렌더된다. 폴더/파일명을 #cmd: 링크로 만들어
 // 클릭 시 해당 명령(cd/cat)이 실행되도록 한다. 권한 문자·정렬은 그대로 유지.
@@ -124,6 +131,9 @@ export function executeCommand(
 
     case "about":
       return { result: { type: "markdown", content: aboutContent } };
+
+    case "business":
+      return { result: { type: "markdown", content: BUSINESS_TEXT } };
 
     case "history": {
       if (commandHistory.length === 0) {

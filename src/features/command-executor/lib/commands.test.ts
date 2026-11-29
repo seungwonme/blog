@@ -118,6 +118,13 @@ describe("executeCommand — misc commands", () => {
     expect(run("hostname").result?.content).toBe("aidenahn.com");
   });
 
+  it("business points to the /business page", () => {
+    const { result } = run("business");
+    expect(result?.type).toBe("markdown");
+    expect(result?.content).toContain("https://www.aidenahn.com/business");
+    expect(run("help").result?.content).toContain("business");
+  });
+
   it("email signals the mailto side effect", () => {
     expect(run("email").openMailto).toBe(true);
   });

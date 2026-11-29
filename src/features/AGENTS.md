@@ -17,7 +17,7 @@
 
 사용자가 입력한 문자열을 `entities/command`의 파서가 `ParsedCommand`로 변환 → `features/command-executor`가 `VirtualFS`(entities/file-system) 상태를 참고해 `CommandResult` 생성 → `features/terminal-output`이 렌더.
 
-지원 명령: `help`, `ls`, `cd`, `cat`, `grep`, `ask`, `!` (chat mode), `about`, `tags`, `whoami`, `date`, `history`, `clear`, `echo`, `banner`, `email`, `hostname`.
+지원 명령: `help`, `ls`, `cd`, `cat`, `grep`, `ask`, `!` (chat mode), `about`, `business`, `tags`, `whoami`, `date`, `history`, `clear`, `echo`, `banner`, `email`, `hostname`.
 
 ## Ask Feature (RAG)
 

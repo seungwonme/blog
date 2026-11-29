@@ -9,6 +9,7 @@ const VALID_COMMANDS: CommandName[] = [
   "grep",
   "ask",
   "about",
+  "business",
   "tags",
   "whoami",
   "hostname",
