@@ -219,10 +219,10 @@ interface PersonJsonLdOptions {
 const AUTHOR_DEFAULTS: PersonJsonLdOptions = {
   name: AUTHOR_NAME,
   url: SITE_URL,
-  jobTitle: "DevRel / OSS Growth",
+  jobTitle: "Growth",
   alternateName: ["안승원", "Seungwon Ahn"],
   description:
-    "AI 에이전트로 일하는 방식을 바꾸고 그 방법을 공유하는 AI Native Engineer. NomaDamas에서 DevRel과 OSS Growth를 담당하며 대모산개발단을 공동창업했다.",
+    "AI 에이전트로 일하는 방식을 바꾸고 그 방법을 공유하는 AI Native Engineer. NomaDamas에서 Growth를 담당하며 해커하우스와 Dazzi, Cozyclay 같은 프로덕트를 홍보한다. 대모산개발단을 공동창업했다.",
   worksFor: [
     { name: "NomaDamas", url: "https://nomadamas.org/" },
     { name: "주식회사 마커", url: "http://markr.ai/" },
@@ -239,7 +239,7 @@ const AUTHOR_DEFAULTS: PersonJsonLdOptions = {
     "n8n",
     "Claude Code",
     "LangGraph",
-    "DevRel",
+    "Growth",
   ],
   sameAs: [
     GITHUB_URL,

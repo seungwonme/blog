@@ -9,17 +9,17 @@ export const ABOUT_VERSIONS = {
     label: "한국어",
     locale: "ko_KR",
     description:
-      "Aiden Ahn (안승원) - NomaDamas DevRel / OSS Growth, DemoDev Co-founder. AI 에이전트, 오픈소스 성장, 워크플로우 자동화.",
+      "Aiden Ahn (안승원) - NomaDamas Growth, DemoDev Co-founder. 해커하우스와 Dazzi, Cozyclay 홍보, AI 에이전트, 워크플로우 자동화.",
     faq: [
       {
         question: "Aiden Ahn은 누구인가요?",
         answer:
-          "안승원(Aiden Ahn)은 주식회사 마커가 운영하는 NomaDamas에서 DevRel과 OSS Growth를 담당하는 AI Native Engineer이자 대모산개발단 공동창업자입니다.",
+          "안승원(Aiden Ahn)은 주식회사 마커가 운영하는 NomaDamas에서 Growth를 담당하는 AI Native Engineer이자 대모산개발단 공동창업자입니다.",
       },
       {
         question: "무슨 일을 하시나요?",
         answer:
-          "AI 오픈소스 프로젝트의 유즈케이스 콘텐츠, SNS, SEO, GitHub 성장 시스템을 구축하고 기업 임직원 대상 AI 바이브코딩 교육과 AI 에이전트 워크플로우 설계를 합니다.",
+          "노마다마스 해커하우스와 Dazzi, Cozyclay 같은 프로덕트를 콘텐츠, SNS, SEO, 행사로 홍보합니다. 기업 임직원 대상 AI 바이브코딩 교육과 AI 에이전트 워크플로우 설계도 합니다.",
       },
       {
         question: "어떤 기술 스택을 사용하나요?",
@@ -43,17 +43,17 @@ export const ABOUT_VERSIONS = {
     label: "English",
     locale: "en_US",
     description:
-      "Aiden Ahn works on developer relations and open-source growth at NomaDamas and co-founded DemoDev. His work covers AI agents and workflow automation.",
+      "Aiden Ahn works on growth at NomaDamas, promoting the hacker house and products such as Dazzi and Cozyclay. He co-founded DemoDev.",
     faq: [
       {
         question: "Who is Aiden Ahn?",
         answer:
-          "Aiden Ahn is an AI-native engineer and co-founder of DemoDev. He works on developer relations and open-source growth at NomaDamas, which is operated by Markr.",
+          "Aiden Ahn is an AI-native engineer and co-founder of DemoDev. At NomaDamas, operated by Markr, he works on growth for the hacker house and products such as Dazzi and Cozyclay.",
       },
       {
         question: "What does Aiden work on?",
         answer:
-          "He creates content about how to use open-source AI projects, manages social media and search visibility, and develops ways to grow projects on GitHub. He also teaches vibe coding to company teams and designs AI agent workflows.",
+          "He promotes the NomaDamas hacker house and products such as Dazzi and Cozyclay through content, social media, search, and events. He also teaches vibe coding to company teams and designs AI agent workflows.",
       },
       {
         question: "What tools does Aiden use?",
