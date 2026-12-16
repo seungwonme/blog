@@ -14,9 +14,8 @@ I use AI agents to change how work gets done, and I share what I learn along the
 
 ## Work Experience
 
-- **[NomaDamas](https://nomadamas.org/) ([Markr](http://markr.ai/))** OSS Growth (Aug 2026 - Present)
-    - Create content that shows how to use open-source AI projects, manage social media, write for search and the blog, and run community programs and events.
-    - Track GitHub stars, site traffic, and social engagement to build a repeatable approach to growing open-source projects through READMEs, demos, and content.
+- **[NomaDamas](https://nomadamas.org/) ([Markr](http://markr.ai/))** Growth (Aug 2026 - Present)
+    - Promote the NomaDamas hacker house and products such as Dazzi and Cozyclay through content, social media, search and the blog, community programs, and events.
 - **[JoCoding AX Partners](https://jocodingax.ai/)** AX Director (Mar 2026 - Jul 2026)
     - Designed and taught courses on Claude Code and AI agents, and advised companies on adopting AI in their workflows.
     - Joined JoCoding AX Partners as an early team member. The company was launched by JoCoding, Primer, and DemoDev. [Press coverage](https://www.junggi.co.kr/news/articleView.html?idxno=35879)
@@ -76,9 +75,9 @@ I use AI agents to change how work gets done, and I share what I learn along the
 - **[JoCoding AX Partners on YouTube](https://www.youtube.com/@%EC%A1%B0%EC%BD%94%EB%94%A9AX%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4)** - Shared practical information on AI and vibe coding (Feb 2025 - Jun 2026).
 - **[AutoRAG Meetup](https://luma.com/wlmnk9mo)** - Hosted the meetup organized by Markr and BrainCrew (Oct 2026).
     - [Event recap video by TeddyNote](https://www.youtube.com/watch?v=h0Xpdf9-Hcs)
-- **AutoRAG x Qwen Hackathon** - Hosted the hackathon at COEX (Dec 10, 2026).
-- **[AutoRAG Conference](https://autorag-conference.nomadamas.org/)** - Hosted the conference (Dec 14, 2026).
-    - [Event page](https://luma.com/1j9tw0oj)
+- **[Build with Qwen: AutoRAG Hackathon 2026](https://luma.com/pcd9sjr8)** - Hosted the hackathon at COEX (Dec 10, 2026).
+- **[AutoRAG Agent Open Source Conference 2026](https://luma.com/1j9tw0oj)** - Hosted the conference (Dec 14, 2026).
+    - [Event site](https://autorag-conference.nomadamas.org/)
 - **Fast Campus** - Open seminars (Oct 2025, [Mar 2026](https://fastcampus.co.kr/event_online_demoseminar)).
 - **Fast Campus** - [Expert interview](https://fastcampus.co.kr/story_interview_demosan) (Mar 2026).
 - **OZ Coding School** - Guest lectures for corporate audiences (Nov 2025 - Dec 2025).
