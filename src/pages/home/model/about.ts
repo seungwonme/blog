@@ -9,12 +9,12 @@ export const ABOUT_VERSIONS = {
     label: "한국어",
     locale: "ko_KR",
     description:
-      "Aiden Ahn (안승원) - NomaDamas DevRel / OSS Growth, DemoDev Co-founder. AI 에이전트, 오픈소스 성장, 워크플로우 자동화.",
+      "Aiden Ahn (안승원) - NomaDamas OSS Growth, DemoDev Co-founder. AI 에이전트, 오픈소스 성장, 워크플로우 자동화.",
     faq: [
       {
         question: "Aiden Ahn은 누구인가요?",
         answer:
-          "안승원(Aiden Ahn)은 주식회사 마커가 운영하는 NomaDamas에서 DevRel과 OSS Growth를 담당하는 AI Native Engineer이자 대모산개발단 공동창업자입니다.",
+          "안승원(Aiden Ahn)은 주식회사 마커가 운영하는 NomaDamas에서 OSS Growth를 담당하는 AI Native Engineer이자 대모산개발단 공동창업자입니다.",
       },
       {
         question: "무슨 일을 하시나요?",
@@ -43,12 +43,12 @@ export const ABOUT_VERSIONS = {
     label: "English",
     locale: "en_US",
     description:
-      "Aiden Ahn works on developer relations and open-source growth at NomaDamas and co-founded DemoDev. His work covers AI agents and workflow automation.",
+      "Aiden Ahn works on open-source growth at NomaDamas and co-founded DemoDev. His work covers AI agents and workflow automation.",
     faq: [
       {
         question: "Who is Aiden Ahn?",
         answer:
-          "Aiden Ahn is an AI-native engineer and co-founder of DemoDev. He works on developer relations and open-source growth at NomaDamas, which is operated by Markr.",
+          "Aiden Ahn is an AI-native engineer and co-founder of DemoDev. He works on open-source growth at NomaDamas, which is operated by Markr.",
       },
       {
         question: "What does Aiden work on?",
